@@ -1,0 +1,392 @@
+.text-center .form-control {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.progress {
+  height: 1.5rem;
+  border-radius: 20px;
+  padding: 3px;
+  border-color: var(--black) !important;
+  background: var(--white);
+}
+.progress-bar {
+  border-radius: 15px;
+  color: var(--black);
+  text-align: right;
+  padding-right: 5px;
+  font-weight: 600;
+  -webkit-transition: width 40ms ease;
+  transition: width 40ms ease;
+}
+
+.video {
+  position: relative;
+  max-width: 420px;
+  margin: 0 auto;
+  width: 100%;
+}
+.video:before {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  left: 0;
+  content: "";
+  -webkit-box-shadow: inset 0 0 5px 5px var(--white);
+          box-shadow: inset 0 0 5px 5px var(--white);
+  z-index: 9;
+}
+.video:after {
+  content: "";
+  display: block;
+  padding-bottom: 66%;
+}
+.videobox {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 0;
+}
+.videobox video {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border: none;
+}
+
+.bgimg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+@media (max-width: 575px) {
+  .bgimg {
+    display: none;
+  }
+}
+
+@media (max-width: 575px) {
+  .ReportList {
+    font-size: 13px !important;
+  }
+}
+.ReportList .loader {
+  position: relative;
+  height: 26px;
+  width: 26px;
+}
+@media (max-width: 575px) {
+  .ReportList .loader {
+    height: 18px;
+    width: 18px;
+  }
+}
+.ReportList .loader svg, .ReportList .loader .check {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  font-size: 32px;
+}
+.ReportList .loader svg {
+  fill: none;
+  stroke: var(--black);
+  stroke-linecap: round;
+  height: 26px;
+  width: 26px;
+}
+@media (max-width: 575px) {
+  .ReportList .loader svg {
+    height: 18px;
+    width: 18px;
+  }
+}
+.ReportList .loader svg:not(.check) {
+  -webkit-animation: spin 1s linear;
+          animation: spin 1s linear;
+  -webkit-animation-iteration-count: 2;
+          animation-iteration-count: 2;
+}
+.ReportList .loader svg.check, .ReportList .loader svg line {
+  stroke: var(--thm);
+}
+.ReportList .loader .check {
+  color: green;
+  opacity: 0;
+  -webkit-animation: fadeIn 0.2s 2s forwards;
+          animation: fadeIn 0.2s 2s forwards;
+  font-size: 36px;
+}
+.ReportList div:nth-child(1) .loader svg:not(.check) {
+  -webkit-animation-iteration-count: 3;
+          animation-iteration-count: 3;
+}
+.ReportList div:nth-child(1) .loader .check {
+  -webkit-animation-delay: 1.2s;
+          animation-delay: 1.2s;
+}
+.ReportList div:nth-child(2) .loader svg:not(.check) {
+  -webkit-animation-iteration-count: 4;
+          animation-iteration-count: 4;
+}
+.ReportList div:nth-child(2) .loader .check {
+  -webkit-animation-delay: 2.4s;
+          animation-delay: 2.4s;
+}
+.ReportList div:nth-child(3) .loader svg:not(.check) {
+  -webkit-animation-iteration-count: 5;
+          animation-iteration-count: 5;
+}
+.ReportList div:nth-child(3) .loader .check {
+  -webkit-animation-delay: 3.6s;
+          animation-delay: 3.6s;
+}
+.ReportList div:nth-child(4) .loader svg:not(.check) {
+  -webkit-animation-iteration-count: 6;
+          animation-iteration-count: 6;
+}
+.ReportList div:nth-child(4) .loader .check {
+  -webkit-animation-delay: 4.8s;
+          animation-delay: 4.8s;
+}
+@-webkit-keyframes spin {
+  to {
+    -webkit-transform: rotate(360deg);
+            transform: rotate(360deg);
+  }
+}
+@keyframes spin {
+  to {
+    -webkit-transform: rotate(360deg);
+            transform: rotate(360deg);
+  }
+}
+@-webkit-keyframes fadeIn {
+  to {
+    opacity: 1;
+    background: var(--white);
+  }
+}
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    background: var(--white);
+  }
+}
+
+.Date {
+  max-width: 550px;
+  width: 100%;
+}
+
+.form-control {
+  padding: 1rem;
+  font-size: 20px;
+  font-weight: 600;
+  max-width: 550px;
+  width: 100%;
+}
+
+.RadioBtn {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 15px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+.RadioBtn .btn {
+  font-weight: 700;
+  font-size: 20px;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  min-width: 90px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+.RadioBtn .btn:has(img) {
+  min-width: 201px;
+  width: 100%;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+@media (max-width: 575px) {
+  .RadioBtn .btn:has(img) {
+    font-size: 12px;
+    min-width: 115px;
+  }
+}
+.RadioBtn .btn-check:checked + .btn {
+  background: var(--thm);
+}
+.RadioBtn .btn img {
+  height: 80px;
+  width: 120px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: top;
+     object-position: top;
+}
+@media (max-width: 575px) {
+  .RadioBtn .btn img {
+    height: 60px;
+    width: 60px;
+  }
+}
+.RadioBtn.Box3 .btn {
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 1rem;
+  font-size: 16px;
+}
+.RadioBtn.Box3 .btn img {
+  height: 150px;
+  width: auto;
+  -webkit-box-ordinal-group: 0;
+      -ms-flex-order: -1;
+          order: -1;
+}
+@media (max-width: 991px) {
+  .RadioBtn.Box3 .btn {
+    min-width: 150px;
+  }
+  .RadioBtn.Box3 .btn img {
+    height: 110px;
+  }
+}
+@media (max-width: 575px) {
+  .RadioBtn.Box3 .btn {
+    min-width: 88px;
+    font-size: 11px;
+    gap: 0.5rem;
+  }
+  .RadioBtn.Box3 .btn img {
+    height: 70px;
+  }
+}
+
+.TestiBox {
+  max-width: 700px;
+  width: 100%;
+  margin: 0 auto;
+  height: auto !important;
+}
+@media (min-width: 992px) {
+  .TestiBox.streview {
+    -webkit-box-orient: horizontal !important;
+    -webkit-box-direction: normal !important;
+        -ms-flex-direction: row !important;
+            flex-direction: row !important;
+    max-width: 950px;
+  }
+  .TestiBox.streview .ImgName {
+    max-width: 260px !important;
+  }
+  .TestiBox.streview p {
+    font-size: 20px !important;
+  }
+}
+@media (max-width: 575px) {
+  .TestiBox {
+    max-width: 500px;
+    text-align: center !important;
+  }
+  .TestiBox > img {
+    height: 16px;
+    margin: 0 auto;
+  }
+}
+@media (max-width: 575px) {
+  .TestiBox .ImgName {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 5px !important;
+    text-align: center;
+    margin: 0 auto;
+  }
+}
+.TestiBox .ImgName img:not(.w-auto) {
+  max-width: 55px;
+  width: 55px;
+  height: 55px;
+}
+@media (max-width: 575px) {
+  .TestiBox .ImgName img:not(.w-auto) {
+    max-width: 48px;
+    width: 48px;
+    height: 48px;
+  }
+}
+.TestiBox .ImgName span {
+  font-weight: 800;
+}
+
+.HeighBox {
+  max-width: 700px;
+  margin: 0 auto;
+  width: 100%;
+}
+.HeighBox > img {
+  height: 266px;
+  width: auto;
+}
+@media (max-width: 767px) {
+  .HeighBox {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .HeighBox > img {
+    height: 110px;
+  }
+}
+
+@media (max-width: 575px) {
+  .input-group svg {
+    width: 20px;
+    height: auto;
+  }
+  .input-group input {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 575px) {
+  .Report svg {
+    width: 175px;
+    height: auto;
+  }
+  .Report .portion {
+    width: 60px !important;
+    height: auto;
+  }
+}/*# sourceMappingURL=step.css.map */

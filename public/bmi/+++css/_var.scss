@@ -1,0 +1,32 @@
+@use 'sass:map';
+@use "sass:string";
+$colors:(
+    "thm":#64FDA4,
+    "thm1":#01C833,
+    "white":#fff,
+    "black":#000,
+    "blue":#34c6f4,
+    "yellow":#f7c630,
+    "orenge":#f76300,
+    "red":#f70100,
+);
+$fonts:(
+    "font":#{"'Onest', sans-serif"},
+);
+$colorthm:map.get($colors, "thm");
+$colorthm1:map.get($colors, "thm1");
+$colorwhite:map.get($colors, "white");
+$colorblack:map.get($colors, "black");
+$colorblue:map.get($colors, "blue");
+$coloryellow:map.get($colors, "yellow");
+$colororenge:map.get($colors, "orenge");
+$colorred:map.get($colors, "red");
+
+$svgthm:string.slice(#{$colorthm}, 2);
+$svgthm1:string.slice(#{$colorthm1}, 2);
+$svgwhite:string.slice(#{$colorwhite}, 2);
+$svgblack:string.slice(#{$colorblack}, 2);
+$svgblue:string.slice(#{$colorblue}, 2);
+$svgyellow:string.slice(#{$coloryellow}, 2);
+$svgorenge:string.slice(#{$colororenge}, 2);
+$svgred:string.slice(#{$colorred}, 2);

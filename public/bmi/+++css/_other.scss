@@ -1,0 +1,29 @@
+$formcon :".form-control";
+@use 'var';
+.card{transition:all .5s}
+.modal .modal-header .btn-close{position:absolute;right:-8px;top:-8px;height:30px;width:30px;border-radius:50%;background-color:#eee;opacity:1;z-index:2;
+    @media (max-width:768px){right:9px;top:9px;background-color:transparent}
+}
+select option:disabled{display:none}
+.input-group>#{$formcon}:focus, .input-group>.form-floating:focus-within, .input-group>.form-select:focus{z-index:3}
+
+#{$formcon}{
+    &[type="file"]:not(:placeholder-shown){padding-top:0;line-height:44px;padding:0 .75rem!important;
+        &::file-selector-button{color:var(--white);background:var(--black)!important;padding-top:0;padding-bottom:0;height:calc(100% + 2px);font-size:15px;position:relative;top:0}
+        ~label{transform:none;background:var(--thm);height:100%;left:auto;right:0;color:var(--white);opacity:1;border-radius:0 5px 5px 0;display:flex;align-items:center;padding:0 12px!important}
+    }
+    &.is-invalid{border-color:var(--bs-form-invalid-border-color)!important}
+}
+.form{
+    &-control:not(textarea),&-select{
+        &[readonly]{background:rgb(var(--black-rgb)/.1);box-shadow:none!important;
+            &:focus{box-shadow:none!important;border-color:rgb(var(--black-rgb)/.2)!important}
+        }
+    }
+    &-select:focus,&-control:focus,.selectize-control .selectize-input:focus,.selectize-control .selectize-input.focus{box-shadow:0 0 0 .25rem rgb(var(--thm1-rgb)/.25)!important;border-color:var(--thm1)!important}
+}
+textarea{resize:none;
+    &#{$formcon}{min-height:7rem!important}
+}
+input:-webkit-autofill,input:-webkit-autofill:focus,textarea:-webkit-autofill,textarea:-webkit-autofill:focus{transition:background-color 600000s 0s, color 600000s 0s}
+input[data-autocompleted],textarea[data-autocompleted]{background-color:transparent!important}

@@ -1,0 +1,68 @@
+@use 'sass:math';
+@use 'sass:list';
+nav{
+    &.menu{
+        img{width:auto}
+        >*{padding:11px;display:flex;gap:20px;justify-content:center;
+            @media (max-width:575px){gap:9px}
+        }
+        .Htop{font-size:14px;position:relative;overflow:hidden;background:var(--black);color:var(--white);font-weight:500;
+            @media (max-width:575px){font-size:10px!important;
+                img{height:13px}
+            }
+        }
+        .Hicon{background:var(--thm);color:rgb(var(--black-rgb)/.2);padding:5px 11px;
+            span{color:var(--black);font-weight:600;font-size:15px;display:flex;align-items:center;gap:5px;line-height:1.1;text-align:left;
+                img{height:20px;width:auto;
+                    @media (max-width:575px){height:14px}
+                }
+                @media (max-width:575px){font-size:9px;text-align:left;justify-content:center;width:86px}
+            }
+            @media (max-width:575px){gap:15px}
+            @media (max-width:350px){gap:6px}
+        }
+    }
+}
+header{position:relative;
+    &.logo{background:rgb(var(--black-rgb)/.04);padding:11px;text-align:center;
+        button{display:flex;gap:6px;font-size:24px;align-items:center;border:none;background:none;font-weight:600;padding:0;
+            &:before{content:'';width:25px;height:16px;background:url('data:image/svg+xml, <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13 10"><path d="M12,5H2M6,9,2,5,6,1" fill="none" stroke="%23000"/></svg>') center/2rem no-repeat!important}
+            @media (max-width:575px){font-size:14px;gap:4px;
+                &:before{width:13px;height:12px;background-size:1rem!important}
+            }
+        }
+        img{width:auto}
+        @media (max-width:575px){img{height:32px;width:auto}}
+    }
+    &.Step{
+        .row{
+            // margin:0 -4px;
+            >*{padding:0 4px}
+        }
+        &:after,&:before{content:'';position:absolute;left:0;bottom:0;background:var(--thm);border-radius:6px;width:20%;height:3px;
+            @media (max-width:575px){height:2px}
+        }
+        &:after{height:12px;width:12px;transform:translateY(50%);bottom:1px;
+            @media (max-width:575px){height:6px;width:6px}
+        }
+        @mixin step($steps...){
+            @for $i from 1 through list.length($steps){
+                $title:list.nth($steps, $i); 
+                @if $title != ""{
+                    &[data-step="#{$title}"]{
+                        &:before{
+                            width:calc(#{$i} * 100% / #{list.length($steps)});
+                        }
+                        &:after{
+                            margin-left:calc(#{$i} * 100% / #{list.length($steps)});
+                        }
+                    }
+                }
+            }
+        }
+        @include step("1", "2", "3", "4", "5", "6");
+        .col-auto{width:115px;
+            @media (max-width:575px){width:57px}
+        }
+    }
+}

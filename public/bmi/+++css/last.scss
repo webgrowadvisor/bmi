@@ -1,0 +1,36 @@
+@use 'var';
+.StarTru{
+    @media (max-width:767px){
+        img{height:21px;width:auto}
+    }
+}
+.ManWoBox{
+    @media (max-width:575px){
+        img{height:120px}
+        .fs-3{font-size:18px!important}
+    }
+}
+footer{display:block!important}
+.graph{display:flex;gap:9px;flex-wrap:wrap;justify-content:space-around;position:relative;
+    .conTx{position:absolute;right:0;top:0}
+    .num,.month{display:flex;justify-content:space-around;gap:12px;font-size:12px;font-weight:700;
+        @media (max-width:575px){font-size:8px}
+    }
+    .num{flex-direction:column}
+    .grimg{width:calc(100% - 50px);height:auto;
+        @media (max-width:575px){width:calc(100% - 26px)}
+    }
+    .month{width:calc(100% - 40px);justify-content:space-between;margin-left:auto;
+        @media (max-width:575px){width:calc(100% - 20px)}
+    }
+}
+.Clients{
+    .swiper-wrapper{transition-timing-function:linear}
+    img{height:auto;width:100%;object-fit:contain;transition:all .5s;filter:grayscale(1);
+        &:hover{filter:grayscale(0)}
+    }
+}
+.Meter{
+    svg{width:75%;margin:0 auto}
+    &Info{font-weight:500}
+}

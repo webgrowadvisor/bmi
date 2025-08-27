@@ -1,0 +1,11 @@
+@use 'other';
+footer{position:relative;color:var(--white);padding-top:30px;background:var(--black);display:none;
+    @media (max-width:575px){.flogo{height:40px!important;width:auto}}
+    *{color:var(--white)}
+}
+.BackTop{position:fixed;bottom:20px;right:15px;display:none;cursor:pointer;color:var(--white);height:40px;width:40px;background:var(--thm);border-radius:50%;box-shadow:0 0 15px rgb(var(--white-rgb)/.3)!important;z-index:9;transition:all .9s;
+    span{display:grid;place-content:center;text-align:center;height:100%;width:100%;margin:3px auto 0;
+        &:after{width:16px;height:16px;border-left:2px solid var(--white);border-top:2px solid var(--white);transform:rotate(45deg);margin:0 auto;content:''}
+    }
+    &:hover{color:var(--white)}
+}
